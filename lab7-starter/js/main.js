@@ -101,8 +101,8 @@ tourList.innerHTML = items.map (cardHTML).join("");
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
 //   #savedCount always shows how many items are saved.
 
-tourList.addEvenListener("click", event => {
-    const btn = event.target.closest("".save-btn");
+tourList.addEventListener("click", event => {
+    const btn = event.target.closest(".save-btn");
 
         if (!btn) {
             return;
