@@ -25,6 +25,20 @@ noteBtn.addEventListener("click", ()=> {
 // - Dark mode button (#themeBtn): switch data-bs-theme on <html>
 //   between "light" and "dark", change its text, and update aria-pressed.
 
+const themeBtn = document.querySelector("#themeBtn");
+
+themeBtn.addEventListener("click", () => {
+    const root = document.documentElement;
+
+    const goDark =
+    root.getAttribute("data-bs-theme") !== "dark";
+
+    root.setAttribute(
+        "data-bs-theme",
+        goDark ? "dark" : "light"
+    );
+    
+})
 
 // PART C: CARDS FROM THE ARRAY
 // - priceLabel(price): "Free" if 0, "Under $5" if less than 5, else "$" + price.
