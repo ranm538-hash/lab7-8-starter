@@ -5,11 +5,23 @@
 // - Set the h1 (#pageTitle) text to a title of your choice.
 const pageTitle = document.querySelector("#pageTitle");
 
-pageTitle.textContent = "Campus Cafe Favourites";
+pageTitle.textContent = "Campus Cafe Menu";
 
 // - Hide note button (#noteBtn): toggle the class d-none on #note,
 //   change the button text between "Hide note" and "Show note",
 //   and update aria-expanded.
+
+const note = document.querySelector("#note");
+
+const noteBtn = document.querySelector("#noteBtn");
+
+noteBtn.addEventListener("click", ()=> {
+    const isHidden = note.classList.toggle("d-none");
+
+    noteBtn.setAttribute("aria-expanded", !isHidden);
+});
+
+
 // - Dark mode button (#themeBtn): switch data-bs-theme on <html>
 //   between "light" and "dark", change its text, and update aria-pressed.
 
