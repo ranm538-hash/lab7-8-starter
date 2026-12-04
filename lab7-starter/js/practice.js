@@ -10,7 +10,7 @@ function show(text) {
 }
 
 // Example of using it (you can delete this line):
-show("Warm-up page is working");
+//show("Warm-up page is working");
 
 // Task 1: Variables
 const studentName = "Mocong";
