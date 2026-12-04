@@ -38,7 +38,12 @@ themeBtn.addEventListener("click", () => {
         goDark ? "dark" : "light"
     );
     
-})
+    themeBtn.textContent =
+    goDark ? "Light mode" : "Dark mode";
+
+    themeBtn.setAttribute("aria-pressed", goDark);
+});
+
 
 // PART C: CARDS FROM THE ARRAY
 // - priceLabel(price): "Free" if 0, "Under $5" if less than 5, else "$" + price.
