@@ -95,5 +95,26 @@ const savedCount = document.querySelector("#savedCount");
 let saved = 0;
 
 // - Draw the cards into #tourList with map and join.
+
+tourList.innerHTML = items.map (cardHTML).join("");
+
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
 //   #savedCount always shows how many items are saved.
+
+tourList.addEvenListener("click", event => {
+    const btn = event.target.closest("".save-btn");
+
+        if (!btn) {
+            return;
+        }
+
+        const isSaved = btn.classList.toggle("is-saved");
+
+        btn.textContent = isSaved ? "Saved" : "Save";
+
+        btn.setAttribute("aria-pressed", isSaved);
+
+        saved = isSaved ? saved + 1 : saved -1;
+
+        savedCount.textContent = saved;
+});
