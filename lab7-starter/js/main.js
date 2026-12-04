@@ -88,6 +88,11 @@ function cardHTML(item) {
     `;
 }
 
+const tourList = document.querySelector("#tourList");
+
+const savedCount = document.querySelector("#savedCount");
+
+let saved = 0;
 
 // - Draw the cards into #tourList with map and join.
 // - Save buttons toggle is-saved, the text Save / Saved and aria-pressed.
